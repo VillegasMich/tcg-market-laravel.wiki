@@ -1,0 +1,1 @@
+# Estilo de programación utilizado
