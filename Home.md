@@ -1,1 +1,1 @@
-Welcome to the tcg-market-laravel wiki!
+# Descripción de la aplicación
