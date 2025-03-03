@@ -1,1 +1,1 @@
-# Descripción de la aplicación
+# Application Description
