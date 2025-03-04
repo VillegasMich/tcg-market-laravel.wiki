@@ -4,7 +4,7 @@
 
 * **Return types**: Every method should specify the return type.
 * **Parameter types**: All the parameters in the function declarations should have the types declared.
-* **View Data associative array**: Every time data needs to be sent to a view implement a `$viewData` associative array with all the information.
+* **View Data associative array**: Every time data needs to be sent to a view implement a `$viewData` associative array with all the information. Create `$viewData` array with all the information instantiated.
 * **Keep Controller logic as simple as possible**: Don't implement extra logic inside the controllers. If other functions are needed, use a helper, util, or another type of class.
 * **Error handling**: Handle errors and return the relevant information.
 
