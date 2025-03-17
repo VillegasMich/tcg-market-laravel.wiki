@@ -31,3 +31,4 @@ Project Scope
 # Class Diagram
 
 # Architecture Diagram
+![TCGArchitecture](https://github.com/user-attachments/assets/adaf511b-4790-4f27-a7f9-82e8956ba9b0)
