@@ -32,5 +32,5 @@ Project Scope
 # Class Diagram
 
 # Architecture Diagram
-![DiagramaArquitecturaTCG drawio](https://github.com/user-attachments/assets/612be832-4310-41ed-9497-73038d1be237)
 
+![DiagramaArquitecturaTCG drawio(1)](https://github.com/user-attachments/assets/6de31ddf-0b90-4883-9073-cabca02af75d)
