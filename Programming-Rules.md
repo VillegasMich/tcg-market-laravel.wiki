@@ -31,7 +31,7 @@
 * **Access using getters and setters**: Always access the attributes with the getters and setters methods.
 * **File names**: `<name>.blade.php` and the principal layout will be `app.blade.php`.
 * **Use translations**: Display all the raw text using the lang function.
-* **CSS**: All the CSS styling comes from Bootstrap.
+* **CSS**: All the CSS styling comes from TailwindCSS.
 * **HTML Tabs**: Indentation for HTML files is 2.
 * **Components**: Create all the components inside the Components folder, access each component with `<x-<componentName>/>`
 
