@@ -9,6 +9,7 @@
 * **View Data associative array**: Every time data needs to be sent to a view implement a `$viewData` associative array with all the information. Create `$viewData` array with all the information instantiated.
 * **Keep Controller logic as simple as possible**: Don't implement extra logic inside the controllers. If other functions are needed, use a helper, util, or another type of class.
 * **Error handling**: Handle errors and return the relevant information.
+* **Validators**: Create a validator class inside `App/Validators` following the naming `<model>Validator.php` with a public static attribute named rules as an array. 
 
 ## Models
 
